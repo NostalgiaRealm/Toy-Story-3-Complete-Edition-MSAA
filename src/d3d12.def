@@ -1,0 +1,4 @@
+LIBRARY d3d12.dll
+EXPORTS
+ D3D12CreateDevice=ts3_CreateDevice @101
+ D3D12SerializeRootSignature=ts3_Serialize @115
