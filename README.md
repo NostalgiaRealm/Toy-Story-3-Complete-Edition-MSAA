@@ -80,9 +80,5 @@ The mod and this documentation were written with an AI coding assistant
 
 ## License
 
-[0BSD](LICENSE): do whatever you want with the source and the builds, also
-commercially. No conditions, no credit needed. This also applies to version
-1.0.0, which came with the MIT license.
-
-No game files are included. Toy Story 3 and what the screenshots show are
+MIT, see [LICENSE](LICENSE). No game files are included. Toy Story 3 is
 © Disney / Pixar.
